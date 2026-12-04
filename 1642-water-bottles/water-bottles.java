@@ -11,15 +11,3 @@ class Solution {
     }
 }
 
-// class Solution(object):
-//     def numWaterBottles(self, numBottles, numExchange):
-
-//         total = numBottles
-//         empty = numBottles
-
-//         while empty >= numExchange:
-//             newBottles = empty // numExchange
-//             total += newBottles
-//             empty = empty % numExchange + newBottles
-
-//         return total
